@@ -437,7 +437,7 @@ HERO_DECK = ("A Houthi missile hits a Saudi Red Sea port pier as a "
              "tanker is struck off the UAE - the war at sea spreads.")
 HERO_STATS = [("1", "pier hit"), ("0", "hurt"), ("3", "drones downed")]
 HERO_STAND = ("The coalition vows a decisive response and bombs Sanaa. "
-              "Brent crude climbs past $95 as shipping fears grow.")
+              "Riyadh targeted a third night; missile and drone downed.")
 HERO_CAPTION = "AI illustration: a missile over a Red Sea port at dusk."
 
 TILES = [
